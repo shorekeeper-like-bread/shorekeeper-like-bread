@@ -4,20 +4,29 @@ Student working where AI meets security: attacking and defending language models
 
 **Interests:** AI red teaming, application security, DevSecOps
 
+**Tools in these projects:** Python, FastAPI, TypeScript, React, Rust, PostgreSQL, Docker, GitHub Actions, Ollama
+
+## Start here
+
+1. **[Red-team report on a local model](https://github.com/shorekeeper-like-bread/multilingual-llm-safety-benchmark/blob/main/reports/2026-12-red-team/README.md)**: 22 attacks in three languages. My firewall cut successful attacks from 35 to 11 of 65, and the report covers what still gets through.
+2. **[AI model, malware and CVE scanner](https://github.com/shorekeeper-like-bread/local-ai-malware-cve-scanner)**: checks model files, code and libraries offline without running any of them.
+3. **[VECTRA-3D](https://shorekeeper-like-bread.github.io/vectra-3d/)**: a 3D city with autonomous drones that opens in your browser.
+
 ## Education
 
 - **RMIT University**, Computer Science, first year. Focus: AI and cybersecurity
 - **Vietnam Aviation Academy (VAA)**, Information Technology, second year. Focus: software and AI
 
-## AI security
+## AI security and language models
 
-- **[Red-team report](https://github.com/shorekeeper-like-bread/multilingual-llm-safety-benchmark/blob/main/reports/2026-12-red-team/README.md)**: 22 attacks in three languages on a local model. My firewall cut successful attacks from 35 to 11 of 65, and the report covers what still gets through.
 - **[Cross-lingual LLM firewall](https://github.com/shorekeeper-like-bread/cross-lingual-llm-firewall)**: a local proxy that scans every prompt and blocks injection attempts, including ones in low-resource languages or encoded in Base64.
 - **[Multilingual LLM safety benchmark](https://github.com/shorekeeper-like-bread/multilingual-llm-safety-benchmark)**: measures whether a model keeps its rules equally well in seven languages, and how many gaps a firewall closes.
 - **[AEGIS-SWARM](https://github.com/shorekeeper-like-bread/aegis-swarm)**: agents look for flaws in a repository. A flaw counts only after a script has reproduced it in a locked-down container.
+- **[Exam prep chatbot](https://github.com/shorekeeper-like-bread/exam-prep-chatbot)**: answers from course documents with citations, on one PC. The README reports its accuracy, including where it is weak.
 
 ## Application and data security
 
+- **[AI model, malware and CVE scanner](https://github.com/shorekeeper-like-bread/local-ai-malware-cve-scanner)**: reads pickle, PyTorch and GGUF files byte by byte, follows "download then run" code, and matches libraries against a local copy of NVD, OSV and CISA KEV.
 - **[AI Security Auditor](https://github.com/shorekeeper-like-bread/ai-security-auditor)**: static analysis with explained findings and patches that can be undone.
 - **[Enterprise DLP](https://github.com/shorekeeper-like-bread/enterprise-dlp-endpoint-monitor)**: management server, Windows agent and browser extension, with Rust.
 - **[VN Data Guard](https://github.com/shorekeeper-like-bread/vn-data-guard)**: finds Vietnamese personal data in documents and databases on Windows, without sending anything to the Internet.
