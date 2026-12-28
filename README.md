@@ -33,6 +33,7 @@ Student working where AI meets security: attacking and defending language models
 ## Computer vision
 
 - **[Fight detection](https://github.com/shorekeeper-like-bread/fight-detection-security-monitor)**: works from body keypoints and never saves the original video.
+- **[Fall detection](https://github.com/shorekeeper-like-bread/fall-detection-stroke-warning)**: detects falls from body pose and sounds an alarm. Tested on two public datasets, with the misses reported.
 - **[Trajectory and collision warning](https://github.com/shorekeeper-like-bread/trajectory-collision-warning)**: predicts paths from a camera.
 - **[Vietnamese licence plate recognition](https://github.com/shorekeeper-like-bread/alpr-ihanoi)**: runs locally on traffic camera pictures.
 
