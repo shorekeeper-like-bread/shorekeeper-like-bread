@@ -11,6 +11,7 @@ Student working where AI meets security: attacking and defending language models
 
 ## AI security
 
+- **[Red-team report](https://github.com/shorekeeper-like-bread/multilingual-llm-safety-benchmark/blob/main/reports/2026-12-red-team/README.md)**: 22 attacks in three languages on a local model. My firewall cut successful attacks from 35 to 11 of 65, and the report covers what still gets through.
 - **[Cross-lingual LLM firewall](https://github.com/shorekeeper-like-bread/cross-lingual-llm-firewall)**: a local proxy that scans every prompt and blocks injection attempts, including ones in low-resource languages or encoded in Base64.
 - **[Multilingual LLM safety benchmark](https://github.com/shorekeeper-like-bread/multilingual-llm-safety-benchmark)**: measures whether a model keeps its rules equally well in seven languages, and how many gaps a firewall closes.
 - **[AEGIS-SWARM](https://github.com/shorekeeper-like-bread/aegis-swarm)**: agents look for flaws in a repository. A flaw counts only after a script has reproduced it in a locked-down container.
